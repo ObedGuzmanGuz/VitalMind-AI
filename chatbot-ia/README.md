@@ -84,7 +84,7 @@ Mensajes automatizados de control para mitigar riesgos legales y de salud.
 
 ## 👤 Responsable
 
-Responsable: **Carlos Daniel**
+Responsable: **Carlos Daniel Garcia Pluma**
 
 Módulo: **Chatbot de Apoyo e IA**
 
